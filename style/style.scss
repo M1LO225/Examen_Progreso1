@@ -1,0 +1,399 @@
+$color-primary: #E53442;
+$color-text: #707070;
+$color-text-light: white;
+$color-text-dark: black;
+$color-bg-light: #D0D0D0;
+$color-bg-dark: #555555;
+$color-bg-white: white;
+
+$layout-padding-h: 90px;
+$layout-padding-v: 20px;
+
+// --- Variables para Responsive ---
+$layout-padding-h-mobile: 20px;
+$layout-padding-v-mobile: 20px;
+$breakpoint-phone: 600px; 
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden; 
+}
+
+
+/* --- Bloque: header --- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 $layout-padding-h;
+
+    &__logo {
+        img {
+            height: 60px;
+        }
+    }
+
+    &__nav {
+        ul {
+            display: flex;
+            gap: 50px;
+            list-style: none;
+        }
+    }
+
+    &__link {
+        text-decoration: none;
+        color: $color-text;
+        font-weight: bold;
+
+        &--active {
+            color: $color-primary;
+        }
+    }
+
+    &__actions {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    &__cart-button {
+        background-color: $color-primary;
+        border: none;
+        color: $color-text-light;
+        font-size: 16px;
+        padding: 5px 15px;
+        border-radius: 5px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        height: 44px;
+        width: 130px;
+    }
+
+    &__avatar {
+        height: 55px;
+        width: 55px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    @media (max-width: $breakpoint-phone) {
+        flex-direction: column;
+        padding: $layout-padding-v-mobile $layout-padding-h-mobile;
+        gap: 25px;
+
+        &__nav {
+            ul {
+                flex-direction: column;
+                gap: 20px;
+                padding: 0;
+                align-items: center;
+            }
+        }
+
+        &__actions {
+            flex-direction: column;
+        }
+    }
+}
+
+/* --- Bloque: main-content --- */
+.main-content {
+    background-color: $color-bg-light;
+    padding: $layout-padding-v $layout-padding-h;
+
+    @media (max-width: $breakpoint-phone) {
+        padding: $layout-padding-v-mobile $layout-padding-h-mobile;
+    }
+}
+
+/* --- Bloque: search-form --- */
+.search-form {
+    position: relative;
+
+    &__input {
+        height: 40px;
+        width: 300px;
+        border-radius: 30px;
+        padding-left: 30px;
+        background-color: transparent;
+        font-size: 17px;
+        color: $color-text-dark;
+    }
+
+    &__icon {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        left: 275px;
+        width: 27px;
+    }
+
+    @media (max-width: $breakpoint-phone) {
+        width: 100%;
+
+        &__input {
+            width: 100%;
+            box-sizing: border-box; 
+            padding-left: 20px;
+            padding-right: 50px;
+            border: 1px solid #999;
+            background-color: $color-bg-white;
+        }
+
+        &__icon {
+            left: auto;
+            right: 15px;
+            width: 20px;
+        }
+    }
+}
+
+/* --- Bloque: image-gallery --- */
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    width: 100%;
+    gap: 16px;
+
+    &__item {
+        &--span-v-2 {
+            grid-row: span 2;
+        }
+    }
+
+    &__image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; 
+    }
+
+    @media (max-width: $breakpoint-phone) {
+        grid-template-columns: 1fr;
+
+        &__item {
+            &--span-v-2 {
+                grid-row: auto;
+            }
+        }
+    }
+}
+
+/* --- Bloque: image-strip --- */
+.image-strip {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+
+    &__image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    @media (max-width: $breakpoint-phone) {
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+/* --- Bloque: template-library --- */
+.template-library {
+    padding: $layout-padding-v $layout-padding-h;
+
+    @media (max-width: $breakpoint-phone) {
+        padding: $layout-padding-v-mobile $layout-padding-h-mobile;
+    }
+}
+
+/* --- Bloque: product-grid --- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-row: 1fr 1fr;
+    gap: 20px;
+    padding: 0;
+
+    @media (max-width: $breakpoint-phone) {
+        grid-template-columns: 1fr; 
+    }
+}
+
+/* --- Bloque: product-card --- */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    background-color: $color-bg-light;
+    box-shadow: 0 5px 0px rgb(0,0,0,0.3);
+    border-radius: 30px;
+    overflow: hidden; 
+
+    &__image {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    &__footer {
+        display: flex; 
+        align-items: center;          
+        padding: 0px 15px;
+        margin: 0px 0px 0px 45px;
+        gap: 30px;
+    }
+
+    &__price {
+        background-color: $color-primary;
+        color : $color-text-light;
+        font-size: 50px;
+        height: 60px;
+        width: 250px;
+        text-align: center;
+        border-radius: 10px;
+        line-height: 60px; 
+    }
+
+    &__cart-button {
+        border: none;
+        width: 100px;
+        height: 70px;
+        border-radius: 10px;
+    }
+
+    @media (max-width: $breakpoint-phone) {
+        &__footer {
+            flex-direction: column;
+            margin: 0;
+            padding: 20px;
+            gap: 15px;
+        }
+
+        &__price {
+            font-size: 28px;
+            width: 100%;
+            height: auto;
+            padding: 10px;
+            line-height: 1.2;
+        }
+
+        &__cart-button {
+            width: 100%;
+            height: 60px;
+        }
+    }
+}
+
+
+/* --- Bloque: footer-contact --- */
+.footer-contact {
+    display: flex;
+    background-color: $color-bg-dark;
+    height: 400px;
+    padding: 50px $layout-padding-h;
+    color: $color-text-light;
+
+    &__logo {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__column {
+        font-size: 20px;
+        font-weight: bold;
+
+        &--contact {
+            width: 650px;
+            h2, ul {
+                padding-left: 200px;
+            }
+        }
+        &--policies {
+            padding-left: 150px;
+            h2 {
+                padding-left: 40px;
+                padding-bottom: 20px;
+            }
+        }
+    }
+    
+    &__list {
+        list-style: none;
+    }
+
+    &__item {
+        padding-bottom: 30px;
+
+        .footer-contact__column--policies & {
+            padding-bottom: 60px;
+        }
+    }
+
+    &__link {
+        text-decoration: none;
+        color: $color-text-light;
+    }
+
+    @media (max-width: $breakpoint-phone) {
+        flex-direction: column;
+        height: auto;
+        padding: $layout-padding-v-mobile $layout-padding-h-mobile;
+        gap: 30px;
+        
+        &__logo {
+            align-items: center;
+        }
+
+        &__column {
+            font-size: 16px;
+            width: 100%;
+            padding-left: 0;
+
+            &--contact {
+                width: 100%;
+                h2, ul {
+                    padding-left: 0;
+                }
+            }
+            &--policies {
+                width: 100%;
+                padding-left: 0;
+                h2 {
+                    padding-left: 0;
+                }
+            }
+        }
+
+        &__list {
+            padding-left: 0;
+        }
+
+        &__item {
+            padding-bottom: 20px;
+            .footer-contact__column--policies & {
+                padding-bottom: 20px;
+            }
+        }
+    }
+}
+
+/* --- Bloque: footer-legal --- */
+.footer-legal {
+    background-color: $color-primary;
+    height: 100px;
+    color: $color-text-light;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @media (max-width: $breakpoint-phone) {
+        height: auto;
+        padding: 25px $layout-padding-h-mobile;
+        text-align: center;
+    }
+}

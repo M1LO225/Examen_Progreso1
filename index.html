@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style/style.css" rel="stylesheet"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>Header con Flexbox</title>
+</head>
+<body>
+    
+    <header class="header">
+        
+        <div class="header__logo">
+            <img src="images/logo.png" alt="Logo">
+        </div>
+        
+        <nav class="header__nav">
+            <ul>
+                <li><a href="#" class="header__link">Home</a></li>
+                <li><a href="#" class="header__link">Blog</a></li>
+                <li><a href="#" class="header__link header__link--active">Hosting Shop</a></li>
+                <li><a href="#" class="header__link">Hosting Tools</a></li>
+                <li><a href="#" class="header__link">Videos</a></li>
+                <li><a href="#" class="header__link">Community</a></li>
+            </ul>
+        </nav>
+        
+        <div class="header__actions">
+            <button class="header__cart-button">
+                <img src="images/shopingcart.png"> 0 item
+            </button>
+            <img class="header__avatar" src="images/user.png" alt="User">
+        </div>
+        
+    </header>
+
+    <main class="main-content">
+        
+        <div class="search-form">
+            <input class="search-form__input" type="text" placeholder="Type to Search"> 
+            <img class="search-form__icon" src="images/loupe.png" alt="Search Icon">
+        </div>
+        
+        <h2 class="main-content__heading">Essentials</h2>
+        
+        <div class="image-gallery">
+            <div class="image-gallery__item image-gallery__item--span-v-2">
+                <img class="image-gallery__image" src="images/living_room.png" alt="Living Room">
+            </div>
+            <div class="image-gallery__item">
+                <img class="image-gallery__image" src="images/bedroom.png" alt="Bed Room">
+            </div>
+            <div class="image-gallery__item">
+                <img class="image-gallery__image" src="images/bathroom.png" alt="Bath Room">
+            </div>
+            <div class="image-gallery__item image-gallery__item--span-v-2">
+                <img class="image-gallery__image" src="images/closet.png" alt="Closet">
+            </div>
+            <div class="image-gallery__item">
+                <img class="image-gallery__image" src="images/TV1.png" alt="TV">
+            </div>
+            <div class="image-gallery__item">
+                <img class="image-gallery__image" src="images/kitchen.png" alt="Kitchen">
+            </div>
+        </div>
+        
+        <div class="image-strip">
+            <div class="image-strip__item">
+                <img class="image-strip__image" src="images/camping.png" alt="Camping">
+            </div>
+            <div class="image-strip__item">
+                <img class="image-strip__image" src="images/gloves.png" alt="Gloves">
+            </div>
+            <div class="image-strip__item">
+                <img class="image-strip__image" src="images/TV2.png" alt="TV">
+            </div>
+        </div>
+    </main>
+
+    <section class="template-library">
+        <h2 class="template-library__heading">Template Library</h2>
+        
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="product-card__image-wrapper">
+                    <img class="product-card__image" src="images/Assured_Shorthold.png" alt="Assred Shorthold">
+                </div>
+                <div class="product-card__footer">
+                    <button class="product-card__cart-button"><img src="images/shopping-cart.png"></button>
+                    <p class="product-card__price">$39.00</p>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img class="product-card__image" src="images/mr_airbnb.png" alt="Assred Shorthold">
+                <div class="product-card__footer">
+                    <button class="product-card__cart-button"><img src="images/shopping-cart.png"></button>
+                    <p class="product-card__price">$39.00</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-card__image" src="images/Air_BNB_Agreement.png" alt="Assred Shorthold">
+                <div class="product-card__footer">
+                    <button class="product-card__cart-button"><img src="images/shopping-cart.png"></button>
+                    <p class="product-card__price">$39.00</p>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img class="product-card__image" src="images/checklist.png" alt="Assred Shorthold">
+                <div class="product-card__footer">
+                    <button class="product-card__cart-button"><img src="images/shopping-cart.png"></button>
+                    <p class="product-card__price">$39.00</p>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img class="product-card__image" src="images/checkout.png" alt="Assred Shorthold">
+                <div class="product-card__footer">
+                    <button class="product-card__cart-button"><img src="images/shopping-cart.png"></button>
+                    <p class="product-card__price">$39.00</p>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img class="product-card__image" src="images/sketch.png" alt="Assred Shorthold">
+                <div class="product-card__footer">
+                    <button class="product-card__cart-button"><img src="images/shopping-cart.png"></button>
+                    <p class="product-card__price">$39.00</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <div class="footer-contact">
+        <div class="footer-contact__logo">
+            <img src="images/logo2.png" alt="Logo">
+            Specialist.com
+        </div>
+        
+        <div class="footer-contact__column footer-contact__column--contact">
+            <h2 class="footer-contact__heading">Contact Us</h2>
+            <ul class="footer-contact__list">
+                <li class="footer-contact__item">Phone: +447277 227078</li>
+                <li class="footer-contact__item">Email: Contact@bnbspecialist.com</li>
+                <li class="footer-contact__item">Business Address: 4 Escro Park, Edinburgh, Scotland, EH1 1RW, United Kingdom</li>
+            </ul>
+        </div>
+
+        <div class="footer-contact__column footer-contact__column--policies">
+            <h2 class="footer-contact__heading">Privacy Policy</h2>
+            <ul class="footer-contact__list">
+                <li class="footer-contact__item"><a href="#" class="footer-contact__link">Payment Policy</a></li>
+                <li class="footer-contact__item"><a href="#" class="footer-contact__link">Refund And Returns Policy</a></li>
+                <li class="footer-contact__item"><a href="#" class="footer-contact__link">Shipping And Handling Policy</a></li>
+                <li class="footer-contact__item"><a href="#" class="footer-contact__link">Terms Of Service</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <footer class="footer-legal">
+        Copyright © 2022. All right reserved
+    </footer>
+
+</body>
+</html>
